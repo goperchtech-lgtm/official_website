@@ -121,10 +121,8 @@ a {
 
 .circuit-bg__trace-base {
   fill: none;
-  stroke: url(#cb-trace);
   stroke-linecap: round;
   stroke-linejoin: round;
-  filter: url(#cb-glow);
 }
 
 .circuit-bg__trace-base--back {

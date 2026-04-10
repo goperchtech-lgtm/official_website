@@ -1,20 +1,12 @@
-import { lazy, Suspense } from "react";
+import { CircuitBackground } from "./components/CircuitBackground";
 import { MorphingTitle } from "./components/MorphingTitle";
-
-const CircuitBackground = lazy(() =>
-  import("./components/CircuitBackground").then((m) => ({
-    default: m.CircuitBackground,
-  }))
-);
 
 const TAGLINE = "Elevate intelligence";
 
 export default function App() {
   return (
     <div className="app">
-      <Suspense fallback={null}>
-        <CircuitBackground />
-      </Suspense>
+      <CircuitBackground />
 
       <header className="top-bar">
         <img

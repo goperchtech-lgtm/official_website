@@ -50,6 +50,8 @@ function TraceLayer({
             className={`circuit-bg__trace-base circuit-bg__trace-base--${layer}`}
             d={spec.d}
             pathLength={1000}
+            stroke="url(#cb-trace)"
+            filter="url(#cb-glow)"
           />
           <path
             className={`circuit-bg__trace-halo circuit-bg__trace-halo--${layer}`}
